@@ -1,0 +1,13 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore temporary files
+*.tmp
+
+# Ignore backup or autosave files
+*.bak
+*.autosave
+
+# Ignore compiled or cache files (if any)
+*.log
